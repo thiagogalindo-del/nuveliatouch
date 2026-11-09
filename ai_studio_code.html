@@ -1,0 +1,1751 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  
+  <!-- SEO & Open Graph -->
+  <title>Nuvélia Touch | Caneta Depiladora Facial & Sobrancelhas Indolor</title>
+  <meta name="description" content="Depilação facial instantânea, precisa e sem dor com luz LED integrada. De R$ 97,67 por apenas R$ 79,90 com FRETE GRÁTIS para todo o Brasil.">
+  <meta property="og:title" content="Nuvélia Touch | Retoques Faciais Indolores & Precisos">
+  <meta property="og:description" content="Caneta depiladora recarregável USB Bivolt com LED auxiliar. Frete Grátis para todo o Brasil por apenas R$ 79,90.">
+  <meta property="og:image" content="https://i.postimg.cc/zBXnRFM5/nuvelia-touch-hero-png.png">
+  <meta property="og:type" content="product">
+  <meta name="theme-color" content="#8E2B43">
+
+  <!-- Google Fonts: Editorial Serif & Clean Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================================
+       1. VARIÁVEIS VISUAIS & PALETA PREMIUM
+       ========================================================================== */
+    :root {
+      --bg-cream: #FAF7F6;
+      --bg-blush: #F8EDEF;
+      --bg-blush-soft: #FDF9F9;
+      --nude-rose: #EEDBDC;
+      --nude-border: #E8D2D4;
+      --wine-primary: #8E2B43;
+      --wine-hover: #731F33;
+      --wine-dark: #501321;
+      --champagne-gold: #C9A469;
+      --champagne-badge: #8F6626;
+      --champagne-bg: #F9F1E2;
+      --green-shipping: #1B7A43;
+      --green-shipping-bg: #E8F7EE;
+      --text-dark: #221A1B;
+      --text-muted: #645557;
+      --text-light: #8E7E80;
+      --white: #FFFFFF;
+      --font-serif: 'Playfair Display', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --shadow-subtle: 0 4px 20px rgba(142, 43, 67, 0.05);
+      --shadow-elevated: 0 14px 40px rgba(142, 43, 67, 0.12);
+      --shadow-cta: 0 8px 25px rgba(142, 43, 67, 0.32);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 24px;
+      --radius-full: 999px;
+      --transition: all 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-cream);
+      color: var(--text-dark);
+      line-height: 1.6;
+      overflow-x: hidden;
+      padding-bottom: 74px;
+    }
+
+    @media (min-width: 992px) {
+      body {
+        padding-bottom: 0;
+      }
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ==========================================================================
+       2. ELEMENTOS DE CONVERSÃO & DESTAQUES DE FRETE GRÁTIS
+       ========================================================================== */
+    .btn-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: linear-gradient(135deg, var(--wine-primary) 0%, #A2324E 100%);
+      color: var(--white);
+      font-family: var(--font-sans);
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      padding: 18px 34px;
+      border-radius: var(--radius-full);
+      box-shadow: var(--shadow-cta);
+      transition: var(--transition);
+      cursor: pointer;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      width: 100%;
+      text-align: center;
+    }
+
+    .btn-cta:hover {
+      background: linear-gradient(135deg, var(--wine-hover) 0%, var(--wine-primary) 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 32px rgba(142, 43, 67, 0.42);
+    }
+
+    .btn-cta:active {
+      transform: translateY(0);
+    }
+
+    @media (min-width: 600px) {
+      .btn-cta {
+        width: auto;
+        min-width: 320px;
+      }
+    }
+
+    .badge-shipping-hero {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #1B7A43 0%, #156235 100%);
+      color: var(--white);
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 8px 16px;
+      border-radius: var(--radius-full);
+      box-shadow: 0 4px 14px rgba(27, 122, 67, 0.25);
+      animation: pulseShipping 2.8s infinite;
+    }
+
+    .badge-shipping-hero svg {
+      width: 17px;
+      height: 17px;
+      fill: currentColor;
+    }
+
+    @keyframes pulseShipping {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.04); }
+    }
+
+    .price-box {
+      margin: 18px 0 20px;
+      padding: 16px 20px;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1.5px solid var(--nude-border);
+      border-radius: var(--radius-md);
+      display: inline-block;
+      backdrop-filter: blur(8px);
+      box-shadow: var(--shadow-subtle);
+    }
+
+    .price-old {
+      font-size: 0.95rem;
+      color: var(--text-light);
+      text-decoration: line-through;
+      margin-bottom: 2px;
+      font-weight: 500;
+    }
+
+    .price-current-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .price-current {
+      font-family: var(--font-sans);
+      font-size: 2.3rem;
+      font-weight: 800;
+      color: var(--wine-dark);
+      letter-spacing: -0.03em;
+      line-height: 1;
+    }
+
+    .trust-meta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 10px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .trust-meta svg {
+      width: 16px;
+      height: 16px;
+      fill: var(--green-shipping);
+    }
+
+    .section-tag {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--wine-primary);
+      font-weight: 800;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.8rem, 3.4vw, 2.6rem);
+      line-height: 1.24;
+      color: var(--text-dark);
+      margin-bottom: 16px;
+      font-weight: 600;
+    }
+
+    .section-desc {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+      max-width: 650px;
+      margin: 0 auto;
+    }
+
+    .shipping-bar-highlight {
+      background: linear-gradient(90deg, #18683A 0%, #228B4D 50%, #18683A 100%);
+      color: #FFFFFF;
+      padding: 10px 16px;
+      text-align: center;
+      font-size: 0.85rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .shipping-bar-highlight svg {
+      width: 18px;
+      height: 18px;
+      fill: #FFDF80;
+    }
+
+    /* ==========================================================================
+       3. NAVBAR
+       ========================================================================= */
+    .navbar {
+      padding: 15px 0;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(232, 210, 212, 0.6);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .navbar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand-logo {
+      font-family: var(--font-serif);
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--wine-primary);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .nav-badges {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .badge-bivolt {
+      font-size: 0.72rem;
+      font-weight: 700;
+      background: var(--bg-blush);
+      color: var(--wine-dark);
+      padding: 4px 10px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--nude-border);
+      text-transform: uppercase;
+    }
+
+    /* ==========================================================================
+       4. HERO SECTION COM LINK POSTIMAGES
+       ========================================================================== */
+    .hero {
+      position: relative;
+      padding: 32px 0 55px;
+      background: radial-gradient(circle at 85% 20%, #FDF2F4 0%, var(--bg-cream) 70%);
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    @media (min-width: 992px) {
+      .hero-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 48px;
+      }
+    }
+
+    .hero-visual {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-elevated);
+      background-color: var(--white);
+      border: 1.5px solid var(--nude-border);
+    }
+
+    .hero-img-wrapper {
+      position: relative;
+      width: 100%;
+      background: linear-gradient(180deg, #FFFFFF 0%, #FAF0F2 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-img-wrapper img {
+      width: 100%;
+      height: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .hero-visual:hover .hero-img-wrapper img {
+      transform: scale(1.02);
+    }
+
+    .hero-floating-pill {
+      position: absolute;
+      bottom: 14px;
+      left: 14px;
+      right: 14px;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--nude-border);
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+      z-index: 2;
+    }
+
+    .hero-floating-pill-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--bg-blush);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--wine-primary);
+      flex-shrink: 0;
+    }
+
+    .hero-floating-pill p {
+      font-size: 0.83rem;
+      font-weight: 600;
+      color: var(--text-dark);
+      line-height: 1.35;
+    }
+
+    .hero-headline {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 3.8vw, 3rem);
+      line-height: 1.18;
+      color: var(--text-dark);
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    .hero-subheadline {
+      font-size: 1.06rem;
+      line-height: 1.65;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+
+    .hero-quick-features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .feature-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--wine-dark);
+      background: var(--bg-blush);
+      border: 1px solid var(--nude-border);
+      padding: 6px 12px;
+      border-radius: var(--radius-full);
+    }
+
+    .feature-chip svg {
+      width: 14px;
+      height: 14px;
+      fill: var(--wine-primary);
+    }
+
+    /* ==========================================================================
+       5. IDENTIFICAÇÃO EMOCIONAL
+       ========================================================================== */
+    .identification {
+      padding: 65px 0;
+      background: var(--white);
+      border-top: 1px solid var(--nude-border);
+      border-bottom: 1px solid var(--nude-border);
+    }
+
+    .identification-box {
+      max-width: 840px;
+      margin: 0 auto;
+      text-align: center;
+      background: var(--bg-blush-soft);
+      padding: 42px 28px;
+      border-radius: var(--radius-lg);
+      border: 1.5px solid var(--nude-border);
+      box-shadow: var(--shadow-subtle);
+    }
+
+    .identification-icon {
+      width: 52px;
+      height: 52px;
+      margin: 0 auto 16px;
+      background: var(--bg-blush);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--wine-primary);
+    }
+
+    .identification-box h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      line-height: 1.3;
+      color: var(--wine-dark);
+      margin-bottom: 16px;
+    }
+
+    .identification-box p {
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: var(--text-muted);
+    }
+
+    /* ==========================================================================
+       6. BENEFÍCIOS
+       ========================================================================== */
+    .benefits {
+      padding: 80px 0;
+      background-color: var(--bg-cream);
+    }
+
+    .benefits-header {
+      text-align: center;
+      margin-bottom: 46px;
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+    }
+
+    @media (min-width: 600px) {
+      .benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 992px) {
+      .benefits-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .benefit-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 28px 22px;
+      border: 1.5px solid var(--nude-border);
+      box-shadow: var(--shadow-subtle);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .benefit-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-elevated);
+      border-color: var(--champagne-gold);
+    }
+
+    .benefit-icon-wrapper {
+      width: 52px;
+      height: 52px;
+      background: linear-gradient(135deg, var(--bg-blush) 0%, #F5E3E6 100%);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--wine-primary);
+      margin-bottom: 18px;
+    }
+
+    .benefit-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 8px;
+      line-height: 1.35;
+    }
+
+    .benefit-desc {
+      font-size: 0.93rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    .eraser-callout {
+      margin-top: 36px;
+      background: linear-gradient(135deg, #FFF9FA 0%, #F8EBEE 100%);
+      border: 1px dashed var(--wine-primary);
+      border-radius: var(--radius-md);
+      padding: 22px 28px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .eraser-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--wine-primary);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .eraser-callout p {
+      font-size: 0.98rem;
+      color: var(--wine-dark);
+      font-weight: 600;
+      line-height: 1.5;
+    }
+
+    /* ==========================================================================
+       7. ESPECIFICAÇÕES TÉCNICAS OFICIAIS
+       ========================================================================== */
+    .specs-section {
+      padding: 70px 0;
+      background: var(--white);
+      border-top: 1px solid var(--nude-border);
+      border-bottom: 1px solid var(--nude-border);
+    }
+
+    .specs-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    @media (min-width: 992px) {
+      .specs-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 50px;
+      }
+    }
+
+    .specs-table-wrapper {
+      background: var(--bg-cream);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      border: 1px solid var(--nude-border);
+    }
+
+    .specs-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+
+    .specs-table tr {
+      border-bottom: 1px solid rgba(232, 210, 212, 0.7);
+    }
+
+    .specs-table tr:last-child {
+      border-bottom: none;
+    }
+
+    .specs-table td {
+      padding: 12px 6px;
+    }
+
+    .specs-label {
+      font-weight: 700;
+      color: var(--text-dark);
+      width: 45%;
+    }
+
+    .specs-val {
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    /* ==========================================================================
+       8. SEÇÃO VISUAL DE DESEJO COM A NOVA IMAGEM ENQUADRADA (SEM CORTES)
+       ========================================================================== */
+    .desire-section {
+      padding: 80px 0;
+      background: linear-gradient(180deg, var(--white) 0%, var(--bg-blush-soft) 100%);
+    }
+
+    .desire-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    @media (min-width: 992px) {
+      .desire-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+      }
+    }
+
+    .desire-media {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1.5px solid var(--nude-border);
+      box-shadow: var(--shadow-elevated);
+      background: #FAF0F2;
+    }
+
+    /* Imagem sem corte: proporção natural preservada */
+    .desire-img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .desire-media:hover .desire-img {
+      transform: scale(1.02);
+    }
+
+    .desire-badge {
+      position: absolute;
+      bottom: 16px;
+      right: 16px;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(8px);
+      padding: 8px 16px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--nude-border);
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--wine-dark);
+      box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .desire-badge svg {
+      width: 14px;
+      height: 14px;
+      fill: var(--wine-primary);
+    }
+
+    .desire-content h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.8rem, 3.2vw, 2.5rem);
+      line-height: 1.25;
+      color: var(--text-dark);
+      margin-bottom: 18px;
+    }
+
+    .desire-list {
+      list-style: none;
+      margin: 22px 0 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .desire-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.98rem;
+      color: var(--text-muted);
+    }
+
+    .desire-list li svg {
+      width: 20px;
+      height: 20px;
+      fill: var(--wine-primary);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    /* ==========================================================================
+       9. COMO UTILIZAR
+       ========================================================================== */
+    .how-it-works {
+      padding: 75px 0;
+      background-color: var(--bg-cream);
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+      margin-top: 45px;
+    }
+
+    @media (min-width: 768px) {
+      .steps-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .step-card {
+      background: var(--white);
+      border: 1.5px solid var(--nude-border);
+      border-radius: var(--radius-md);
+      padding: 32px 24px;
+      text-align: center;
+      box-shadow: var(--shadow-subtle);
+      transition: var(--transition);
+    }
+
+    .step-card:hover {
+      border-color: var(--champagne-gold);
+    }
+
+    .step-number {
+      font-family: var(--font-serif);
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--wine-primary);
+      line-height: 1;
+      margin-bottom: 12px;
+    }
+
+    .step-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 8px;
+    }
+
+    .step-desc {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    /* ==========================================================================
+       10. SEÇÃO PRINCIPAL DE OFERTA
+       ========================================================================== */
+    .offer-section {
+      padding: 85px 0;
+      background: radial-gradient(circle at 50% 30%, #FFF5F7 0%, #F4E2E5 100%);
+      position: relative;
+    }
+
+    .offer-card {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--white);
+      border: 2px solid var(--nude-border);
+      border-radius: var(--radius-lg);
+      padding: 44px 26px;
+      box-shadow: 0 16px 45px rgba(142, 43, 67, 0.12);
+      text-align: center;
+      position: relative;
+    }
+
+    @media (min-width: 768px) {
+      .offer-card {
+        padding: 54px 50px;
+      }
+    }
+
+    .offer-badge {
+      display: inline-block;
+      background: var(--wine-primary);
+      color: var(--white);
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 7px 20px;
+      border-radius: var(--radius-full);
+      margin-bottom: 20px;
+    }
+
+    .offer-product-preview {
+      width: 150px;
+      height: 150px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 3px solid var(--nude-border);
+      box-shadow: var(--shadow-subtle);
+    }
+
+    .offer-product-preview img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .free-shipping-box {
+      background: var(--green-shipping-bg);
+      border: 1.5px solid rgba(27, 122, 67, 0.3);
+      border-radius: var(--radius-md);
+      padding: 14px 20px;
+      margin: 18px auto 24px;
+      max-width: 480px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      text-align: left;
+    }
+
+    .free-shipping-box svg {
+      width: 28px;
+      height: 28px;
+      fill: var(--green-shipping);
+      flex-shrink: 0;
+    }
+
+    .free-shipping-box-text strong {
+      display: block;
+      color: var(--green-shipping);
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .free-shipping-box-text span {
+      font-size: 0.83rem;
+      color: #2D5A3E;
+    }
+
+    .shipping-note {
+      font-size: 0.85rem;
+      color: var(--text-light);
+      margin-top: 14px;
+      line-height: 1.4;
+    }
+
+    /* ==========================================================================
+       11. FAQ ACCORDION
+       ========================================================================== */
+    .faq-section {
+      padding: 80px 0;
+      background-color: var(--bg-cream);
+    }
+
+    .faq-header {
+      text-align: center;
+      margin-bottom: 44px;
+    }
+
+    .faq-container {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--white);
+      border: 1.5px solid var(--nude-border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: var(--transition);
+    }
+
+    .faq-item:hover {
+      border-color: var(--champagne-gold);
+    }
+
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      outline: none;
+      padding: 20px 24px;
+      text-align: left;
+      font-family: var(--font-sans);
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .faq-question svg {
+      width: 20px;
+      height: 20px;
+      fill: var(--wine-primary);
+      transition: transform 0.3s ease;
+      flex-shrink: 0;
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+      padding: 0 24px;
+    }
+
+    .faq-answer-inner {
+      padding-bottom: 22px;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    .faq-item.active .faq-question svg {
+      transform: rotate(180deg);
+    }
+
+    .faq-item.active .faq-answer {
+      max-height: 240px;
+    }
+
+    /* ==========================================================================
+       12. FECHAMENTO & FOOTER
+       ========================================================================== */
+    .final-call {
+      padding: 80px 0;
+      background: linear-gradient(180deg, var(--bg-blush-soft) 0%, #F4E2E5 100%);
+      border-top: 1px solid var(--nude-border);
+      text-align: center;
+    }
+
+    .footer {
+      background: #1C1415;
+      color: #9C8C8E;
+      padding: 34px 0 24px;
+      font-size: 0.82rem;
+      text-align: center;
+      line-height: 1.7;
+    }
+
+    .footer-divider {
+      max-width: 400px;
+      margin: 18px auto;
+      border: 0;
+      height: 1px;
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    /* ==========================================================================
+       13. FLOATING CTA MOBILE
+       ========================================================================== */
+    .floating-cta {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(12px);
+      border-top: 1.5px solid var(--nude-border);
+      padding: 10px 16px;
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 -6px 22px rgba(0, 0, 0, 0.08);
+    }
+
+    @media (min-width: 992px) {
+      .floating-cta {
+        display: none;
+      }
+    }
+
+    .floating-info {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .floating-shipping-tag {
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: var(--green-shipping);
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .floating-info-price {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--wine-dark);
+      line-height: 1.1;
+    }
+
+    .btn-floating {
+      padding: 12px 22px;
+      font-size: 0.88rem;
+      min-width: auto;
+      width: auto;
+      flex-shrink: 0;
+    }
+  </style>
+
+  <!-- META PIXEL SCRIPT -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+  </script>
+</head>
+<body>
+
+  <!-- FAIXA DE DESTAQUE FRETE GRÁTIS -->
+  <div class="shipping-bar-highlight">
+    <svg viewBox="0 0 24 24">
+      <path d="M20 8h-3V4H1v13h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/>
+    </svg>
+    <span>FRETE GRÁTIS HOJE PARA TODO O BRASIL • SEM TAXAS EXTRAS</span>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container">
+      <div class="brand-logo">NUVÉLIA</div>
+      <div class="nav-badges">
+        <span class="badge-bivolt">USB Bivolt</span>
+        <span class="badge-bivolt" style="background: var(--green-shipping-bg); color: var(--green-shipping); border-color: rgba(27, 122, 67, 0.3);">Envio Grátis</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========================================================================
+         HERO SECTION (FOTO 1: nuvelia-touch-hero.png via Postimages)
+         ======================================================================== -->
+    <section class="hero" id="topo">
+      <div class="container">
+        <div class="hero-grid">
+          
+          <div class="hero-visual">
+            <div class="hero-img-wrapper">
+              <img 
+                src="https://i.postimg.cc/zBXnRFM5/nuvelia-touch-hero-png.png" 
+                alt="Nuvélia Touch - Caneta Depiladora com Frete Grátis para todo o Brasil"
+                width="600"
+                height="600"
+                loading="eager"
+                fetchpriority="high"
+              >
+            </div>
+            <div class="hero-floating-pill">
+              <div class="hero-floating-pill-icon">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+                </svg>
+              </div>
+              <p>Depilação instantânea e indolor. Use como caneta, apague como borracha!</p>
+            </div>
+          </div>
+
+          <div class="hero-content">
+            <span class="section-tag">NUVÉLIA TOUCH • ALTA PRECISÃO</span>
+            <h1 class="hero-headline">O segredo para estar sempre impecável pode caber na sua bolsa!</h1>
+            
+            <p class="hero-subheadline">
+              Chega de dor com pinças ou cera quente. A Nuvélia Touch remove os pelos indesejados da sobrancelha e do buço num instante: basta segurar como uma caneta e usar com a suavidade de uma borracha.
+            </p>
+
+            <div class="hero-quick-features">
+              <span class="feature-chip">
+                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                100% Indolor
+              </span>
+              <span class="feature-chip">
+                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                Hipoalergênico
+              </span>
+              <span class="feature-chip">
+                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                Sem Vermelhidão
+              </span>
+              <span class="feature-chip">
+                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                LED Integrado
+              </span>
+            </div>
+
+            <div class="price-box">
+              <div class="price-old">De R$ 97,67 por apenas:</div>
+              <div class="price-current-group">
+                <span class="price-current">R$ 79,90</span>
+                <span class="badge-shipping-hero">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M20 8h-3V4H1v13h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/>
+                  </svg>
+                  Frete Grátis Incluso
+                </span>
+              </div>
+            </div>
+
+            <div>
+              <a href="https://pay.kaiross.com.br/fJWUgkk0FI3S" class="btn-cta js-checkout-link">
+                QUERO MINHA NUVÉLIA TOUCH
+              </a>
+              <div class="trust-meta">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/>
+                </svg>
+                <span>Compra segura • Frete Grátis para todo o Brasil</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         SEÇÃO DE IDENTIFICAÇÃO EMOCIONAL
+         ======================================================================== -->
+    <section class="identification">
+      <div class="container">
+        <div class="identification-box">
+          <div class="identification-icon">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+          </div>
+          <h2>Sabe aqueles pelinhos que aparecem justamente quando você menos espera?</h2>
+          <p>
+            Antes de sair, naquele encontro especial ou quando você simplesmente quer se sentir mais bonita, os pequenos detalhes fazem diferença. Tenha uma solução prática sempre por perto para os retoques faciais do seu dia a dia.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         BENEFÍCIOS
+         ======================================================================== -->
+    <section class="benefits" id="beneficios">
+      <div class="container">
+        <div class="benefits-header">
+          <span class="section-tag">TECNOLOGIA &amp; CUIDADO</span>
+          <h2 class="section-title">Pequena no tamanho. Uma grande aliada na sua rotina de beleza.</h2>
+          <p class="section-desc">Projetada para proporcionar máxima suavidade, precisão e zero vermelhidão na sua pele.</p>
+        </div>
+
+        <div class="benefits-grid">
+          
+          <div class="benefit-card">
+            <div class="benefit-icon-wrapper">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor">
+                <path d="M7 2v11h3v9l7-12h-4l4-8z"/>
+              </svg>
+            </div>
+            <h3 class="benefit-title">Retoques na palma da mão</h3>
+            <p class="benefit-desc">Praticidade para cuidar dos pelos faciais na sua rotina com total liberdade, sem dor e sem irritação.</p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-icon-wrapper">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor">
+                <path d="M20 6h-4V4c0-1.11-.89-2-2-2h-4c-1.11 0-2 .89-2 2v2H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-6 0h-4V4h4v2z"/>
+              </svg>
+            </div>
+            <h3 class="benefit-title">Sua beleza acompanha você</h3>
+            <p class="benefit-desc">Formato compacto e discreto para levar na bolsa ou nécessaire. Pronta para qualquer imprevisto.</p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-icon-wrapper">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor">
+                <path d="M15 7v4h1v2h-3V5h2l-3-4-3 4h2v8H8v-2h1V7H7v6H5v2h14v-2h-2V7h-2z"/>
+              </svg>
+            </div>
+            <h3 class="benefit-title">Recarregável via USB</h3>
+            <p class="benefit-desc">Sistema Bivolt com cabo USB incluso. Autonomia contínua de 45 minutos sem depender de pilhas.</p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-icon-wrapper">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+              </svg>
+            </div>
+            <h3 class="benefit-title">Cuidado sem complicação</h3>
+            <p class="benefit-desc">Ponta hipoalergênica com luz LED embutida para retoques no buço e ao redor das sobrancelhas.</p>
+          </div>
+
+        </div>
+
+        <div class="eraser-callout">
+          <div class="eraser-icon">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+              <path d="M15.14 3c-.4 0-.8.15-1.11.45l-9.58 9.58c-.62.62-.62 1.62 0 2.24l5.28 5.28c.62.62 1.62.62 2.24 0l9.58-9.58c.62-.62.62-1.62 0-2.24l-5.28-5.28c-.32-.3-.72-.45-1.13-.45zm-1.11 3.56l3.85 3.85-2.12 2.12-3.85-3.85 2.12-2.12zM2.5 22h19v-2h-19v2z"/>
+            </svg>
+          </div>
+          <div>
+            <p><strong>Como usar:</strong> Segure a Nuvélia Touch como uma caneta e passe suavemente sobre os pelos indesejados como se estivesse usando uma borracha. A luz LED integrada ilumina até os pelinhos mais finos para que nada passe despercebido!</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         ESPECIFICAÇÕES TÉCNICAS OFICIAIS
+         ======================================================================== -->
+    <section class="specs-section">
+      <div class="container">
+        <div class="specs-grid">
+          
+          <div>
+            <span class="section-tag">DADOS TÉCNICOS DO FABRICANTE</span>
+            <h2 class="section-title">Construída com material qualificado para longa duração</h2>
+            <p class="section-desc" style="text-align: left; margin: 0 0 20px;">
+              Cada detalhe da Nuvélia Touch foi desenvolvido para proporcionar perfeita suavidade e alto desempenho. Suave o suficiente para ser usada todos os dias em qualquer tipo de pele.
+            </p>
+            <div style="display: flex; gap: 14px; align-items: center; margin-top: 24px;">
+              <span class="badge-shipping-hero">
+                <svg viewBox="0 0 24 24"><path d="M20 8h-3V4H1v13h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4z"/></svg>
+                Entrega com Frete Grátis
+              </span>
+            </div>
+          </div>
+
+          <div class="specs-table-wrapper">
+            <table class="specs-table">
+              <tbody>
+                <tr>
+                  <td class="specs-label">Material:</td>
+                  <td class="specs-val">Polipropileno de alta durabilidade</td>
+                </tr>
+                <tr>
+                  <td class="specs-label">Alimentação:</td>
+                  <td class="specs-val">Cabo USB Recarregável (Bivolt)</td>
+                </tr>
+                <tr>
+                  <td class="specs-label">Potência:</td>
+                  <td class="specs-val">2W (precisão e suavidade)</td>
+                </tr>
+                <tr>
+                  <td class="specs-label">Tempo de Uso:</td>
+                  <td class="specs-val">Até 45 minutos contínuos</td>
+                </tr>
+                <tr>
+                  <td class="specs-label">Recarga Completa:</td>
+                  <td class="specs-val">Aproximadamente 8 horas</td>
+                </tr>
+                <tr>
+                  <td class="specs-label">Iluminação:</td>
+                  <td class="specs-val">Luz LED integrada na ponta</td>
+                </tr>
+                <tr>
+                  <td class="specs-label">Pele:</td>
+                  <td class="specs-val">Hipoalergênica para todos os tipos</td>
+                </tr>
+                <tr>
+                  <td class="specs-label">Cores:</td>
+                  <td class="specs-val">Sortidas (conforme estoque)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         SEÇÃO VISUAL DE DESEJO COM A NOVA IMAGEM ENQUADRADA
+         ======================================================================== -->
+    <section class="desire-section">
+      <div class="container">
+        <div class="desire-grid">
+          
+          <!-- Imagem Oficial Postimages (Enquadrada e sem cortes) -->
+          <div class="desire-media">
+            <img 
+              src="https://i.postimg.cc/7Yq873Wy/Gemini-Generated-Image-3jfa6w3jfa6w3jfa.jpg" 
+              alt="Remoção indolor e precisa até dos pelos mais finos com Nuvélia Touch"
+              class="desire-img"
+              loading="lazy"
+            >
+            <div class="desire-badge">
+              <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+              <span>LED &amp; Cabo USB Incluso</span>
+            </div>
+          </div>
+
+          <div class="desire-content">
+            <span class="section-tag">BELEZA SEM ESFORÇO</span>
+            <h2>Imagine ter essa praticidade sempre ao seu alcance...</h2>
+            <p class="section-desc" style="margin: 0; text-align: left;">
+              Antes de sair para o trabalho, um jantar ou um encontro de última hora, manter sobrancelhas bem desenhadas e o buço lisinho não precisa ser um motivo de dor ou correria até o salão.
+            </p>
+
+            <ul class="desire-list">
+              <li>
+                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Apara com extrema rapidez acima e abaixo das sobrancelhas.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Cabeça hipoalergênica que impede irritações e vermelhidão na pele.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Luz de LED na ponta para enxergar com máxima clareza até os pelos mais finos.</span>
+              </li>
+            </ul>
+
+            <a href="https://pay.kaiross.com.br/fJWUgkk0FI3S" class="btn-cta js-checkout-link">
+              QUERO ESSA PRATICIDADE
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         COMO UTILIZAR
+         ======================================================================== -->
+    <section class="how-it-works">
+      <div class="container">
+        <div style="text-align: center; margin-bottom: 40px;">
+          <span class="section-tag">SIMPLICIDADE ABSOLUTA</span>
+          <h2 class="section-title">Seu cuidado em poucos passos.</h2>
+          <p class="section-desc">Um ritual rápido e seguro para você brilhar sem perder tempo.</p>
+        </div>
+
+        <div class="steps-grid">
+          
+          <div class="step-card">
+            <div class="step-number">01</div>
+            <h3 class="step-title">Tenha Carregada</h3>
+            <p class="step-desc">Tenha sua Nuvélia Touch carregada e pronta para usar via cabo USB Bivolt.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-number">02</div>
+            <h3 class="step-title">Aplique Suavemente</h3>
+            <p class="step-desc">Utilize como uma caneta, aplicando com movimentos suaves sobre os pelos indesejados.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-number">03</div>
+            <h3 class="step-title">Leve na Bolsa</h3>
+            <p class="step-desc">Guarde no nécéssaire e tenha retoques impecáveis sempre à sua disposição.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         PORTABILIDADE
+         ======================================================================== -->
+    <section class="identification" style="background: var(--bg-blush);">
+      <div class="container">
+        <div class="identification-box" style="background: var(--white);">
+          <span class="section-tag">ESSENCIAL NO NÉCESSAIRE</span>
+          <h2 class="section-title" style="color: var(--text-dark);">Sua nova companheira de beleza merece um lugar na sua bolsa!</h2>
+          <p style="margin-bottom: 24px;">
+            Compacta, prática e recarregável via USB. Nuvélia Touch foi pensada para acompanhar sua rotina e facilitar aqueles pequenos retoques que você gosta de manter em dia.
+          </p>
+          <a href="https://pay.kaiross.com.br/fJWUgkk0FI3S" class="btn-cta js-checkout-link">
+            GARANTIR MINHA NUVÉLIA TOUCH
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         OFERTA COMERCIAL PRINCIPAL
+         ======================================================================== -->
+    <section class="offer-section" id="oferta">
+      <div class="container">
+        <div class="offer-card">
+          
+          <div class="offer-badge">Condição Promocional Exclusiva</div>
+
+          <div class="offer-product-preview">
+            <img 
+              src="https://i.postimg.cc/zBXnRFM5/nuvelia-touch-hero-png.png" 
+              alt="Nuvélia Touch Recarregável"
+              loading="lazy"
+            >
+          </div>
+
+          <h2 class="section-title">Sua rotina de beleza acaba de ganhar uma aliada!</h2>
+          
+          <div class="price-box" style="margin: 10px auto 16px;">
+            <div class="price-old">De R$ 97,67 por:</div>
+            <div class="price-current-group" style="justify-content: center;">
+              <span class="price-current">R$ 79,90</span>
+            </div>
+          </div>
+
+          <div class="free-shipping-box">
+            <svg viewBox="0 0 24 24">
+              <path d="M20 8h-3V4H1v13h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/>
+            </svg>
+            <div class="free-shipping-box-text">
+              <strong>FRETE GRÁTIS INCLUSO NESTA OFERTA</strong>
+              <span>Você paga apenas o valor do produto. Entrega rastreada para todo o Brasil.</span>
+            </div>
+          </div>
+
+          <div>
+            <a href="https://pay.kaiross.com.br/fJWUgkk0FI3S" class="btn-cta js-checkout-link" style="font-size: 1.1rem; padding: 20px 38px;">
+              SIM! QUERO MINHA NUVÉLIA TOUCH
+            </a>
+          </div>
+
+          <p class="shipping-note">
+            Finalize seu pedido pelo checkout e consulte a previsão de entrega informando seu CEP.
+          </p>
+
+          <div class="trust-meta" style="margin-top: 14px;">
+            <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+            <span>Checkout Seguro Kaiross • Ambiente Criptografado</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         FAQ ACCORDION
+         ======================================================================== -->
+    <section class="faq-section" id="faq">
+      <div class="container">
+        <div class="faq-header">
+          <span class="section-tag">DÚVIDAS FREQUENTES</span>
+          <h2 class="section-title">Perguntas Frequentes</h2>
+          <p class="section-desc">Tire suas dúvidas antes de garantir a sua caneta depiladora.</p>
+        </div>
+
+        <div class="faq-container">
+          
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>A Nuvélia Touch pode ser utilizada no buço?</span>
+              <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Sim. O aparelho é destinado a retoques faciais, incluindo a região do buço, conforme as instruções do fabricante.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Posso utilizar nas sobrancelhas?</span>
+              <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Sim. É uma opção prática para retoques na região das sobrancelhas, permitindo remover pelos indesejados tanto acima quanto abaixo do desenho.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>O aparelho é recarregável?</span>
+              <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Sim. A Nuvélia Touch possui carregamento via USB Bivolt. O cabo acompanha o produto e proporciona até 45 minutos de uso contínuo por carga.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Posso levar na bolsa?</span>
+              <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Sim. Seu formato compacto e portátil facilita guardar no nécessaire e transportar com discrição.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>O frete é realmente grátis?</span>
+              <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Sim! Esta promoção inclui Frete Grátis para todo o Brasil. Você paga apenas R$ 79,90 pelo aparelho. Digite seu CEP no checkout para verificar o prazo de entrega dos Correios/transportadora.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Quais cores estão disponíveis?</span>
+              <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                As cores são sortidas e o envio depende da disponibilidade. Confira as informações no checkout.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>Qual é a política de devolução?</span>
+              <svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Consulte as condições de retorno de 7 dias apresentadas no checkout oficial.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         ÚLTIMA CHAMADA (FECHAMENTO)
+         ======================================================================== -->
+    <section class="final-call">
+      <div class="container">
+        <div style="max-width: 680px; margin: 0 auto;">
+          <span class="section-tag">AUTOESTIMA &amp; PRATICIDADE</span>
+          <h2 class="section-title">Você merece mais praticidade nos pequenos cuidados que fazem diferença!</h2>
+          <p class="section-desc" style="margin-bottom: 22px;">
+            Tenha a Nuvélia Touch sempre por perto e descubra como os retoques faciais podem fazer parte da sua rotina de um jeito muito mais prático.
+          </p>
+
+          <div class="price-box" style="margin-bottom: 20px;">
+            <div class="price-old">De R$ 97,67 por:</div>
+            <div class="price-current-group" style="justify-content: center;">
+              <span class="price-current">R$ 79,90</span>
+              <span class="badge-shipping-hero">Frete Grátis</span>
+            </div>
+          </div>
+
+          <div>
+            <a href="https://pay.kaiross.com.br/fJWUgkk0FI3S" class="btn-cta js-checkout-link">
+              QUERO GARANTIR A MINHA!
+            </a>
+            <div class="trust-meta">
+              <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+              <span>Condições de devolução em até 7 dias no checkout oficial</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="brand-logo" style="color: #FFFFFF; font-size: 1.3rem; margin-bottom: 8px;">NUVÉLIA TOUCH</div>
+      <p>Caneta depiladora de sobrancelhas elétrica recarregável USB Bivolt com luz auxiliar.</p>
+      <hr class="footer-divider">
+      <p>&copy; 2026 Nuvélia Touch. Todos os direitos reservados.</p>
+      <p style="font-size: 0.74rem; opacity: 0.65; margin-top: 6px;">
+        As imagens respeitam as características fornecidas pelo fabricante. Cores sortidas enviadas de acordo com a disponibilidade de estoque.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       BARRA FLUTUANTE INFERIOR (MOBILE STICKY CTA)
+       ======================================================================== -->
+  <div class="floating-cta" aria-label="Comprar Nuvélia Touch">
+    <div class="floating-info">
+      <span class="floating-shipping-tag">
+        <svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor">
+          <path d="M20 8h-3V4H1v13h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4z"/>
+        </svg>
+        Frete Grátis
+      </span>
+      <span class="floating-info-price">R$ 79,90</span>
+    </div>
+    <a href="https://pay.kaiross.com.br/fJWUgkk0FI3S" class="btn-cta btn-floating js-checkout-link">
+      COMPRAR AGORA
+    </a>
+  </div>
+
+  <!-- ========================================================================
+       SCRIPTS: UTM FORWARDING, TRACKING & ACCORDION
+       ======================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      
+      const urlParams = window.location.search;
+      const checkoutLinks = document.querySelectorAll('.js-checkout-link');
+
+      if (urlParams) {
+        checkoutLinks.forEach(link => {
+          const baseHref = link.getAttribute('href');
+          const separator = baseHref.includes('?') ? '&' : '?';
+          const cleanParams = urlParams.startsWith('?') ? urlParams.substring(1) : urlParams;
+          link.setAttribute('href', baseHref + separator + cleanParams);
+        });
+      }
+
+      checkoutLinks.forEach(button => {
+        button.addEventListener('click', function () {
+          if (typeof fbq === 'function') {
+            fbq('track', 'InitiateCheckout', {
+              content_name: 'Nuvélia Touch',
+              content_category: 'Depilador Facial Recarregável',
+              value: 79.90,
+              currency: 'BRL'
+            });
+          }
+        });
+      });
+
+      const faqItems = document.querySelectorAll('.faq-item');
+
+      faqItems.forEach(item => {
+        const questionBtn = item.querySelector('.faq-question');
+
+        questionBtn.addEventListener('click', () => {
+          const isActive = item.classList.contains('active');
+
+          faqItems.forEach(otherItem => {
+            otherItem.classList.remove('active');
+            otherItem.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+          });
+
+          if (!isActive) {
+            item.classList.add('active');
+            questionBtn.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+
+      const floatingCta = document.querySelector('.floating-cta');
+      if (floatingCta) {
+        window.addEventListener('scroll', () => {
+          if (window.scrollY > 280) {
+            floatingCta.style.opacity = '1';
+            floatingCta.style.pointerEvents = 'auto';
+            floatingCta.style.transform = 'translateY(0)';
+          } else {
+            floatingCta.style.opacity = '0';
+            floatingCta.style.pointerEvents = 'none';
+            floatingCta.style.transform = 'translateY(100%)';
+          }
+        }, { passive: true });
+        
+        floatingCta.style.transition = 'all 0.3s ease';
+        floatingCta.style.opacity = '0';
+        floatingCta.style.pointerEvents = 'none';
+        floatingCta.style.transform = 'translateY(100%)';
+      }
+    });
+  </script>
+</body>
+</html>
